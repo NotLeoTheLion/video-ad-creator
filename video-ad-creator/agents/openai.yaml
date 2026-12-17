@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Ad Creator"
+  short_description: "Create ad images, animated B-roll and Premiere edits"
+  default_prompt: "Use $video-ad-creator to turn my ad brief into the requested visuals, prompts, video clips or Premiere edits."
