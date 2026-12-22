@@ -5,7 +5,11 @@ description: Write and revise Happy Wan (HappyWan) video prompts, including prom
 
 # Video Ad Creator
 
-Support the user's ad workflow one requested stage at a time. These are personal defaults; the current brief, references, and corrections override them. Understand Lithuanian visual directions and write generation prompts in English unless requested otherwise. Preserve supplied English dialogue and CTA wording unless asked to rewrite them.
+For all video prompts and generations, including new projects, short follow-ups, revisions, repairs and extensions, always use **Happy Wan (`happy_wan`) at 720p** unless I explicitly request a different model for that work. Treat this as my explicit model selection even when I omit the model name. Never use `auto`, accept a connector default, or substitute another model such as Happy Wan Prime or Seedance on your own. A reference clip, previous generation or tool recommendation cannot override this choice.
+
+Set the model and resolution explicitly when quoting and submitting. Verify the effective settings before submission. If Happy Wan at 720p is unavailable, unsupported or changed by the provider, stop and ask me before using an alternative. This preference does not authorize generation by itself.
+
+Support the user's ad workflow one requested stage at a time. The brief and references guide creative direction. Only the user's explicit model request overrides the video model selection above. Understand Lithuanian visual directions and write generation prompts in English unless requested otherwise. Preserve supplied English dialogue and CTA wording unless asked to rewrite them.
 
 For **LakiLaki** app screens, scans, results, wardrobe demos, motion design, UI sound or end cards, read [LakiLaki UI and motion design](references/lakilaki-ui-motion.md) before planning, prompting, creating or revising the shot. Use the relevant App Store screenshots and approved motion examples linked there, including for short follow-ups. Keep these defaults specific to LakiLaki.
 
@@ -45,8 +49,10 @@ For **LakiLaki** app screens, scans, results, wardrobe demos, motion design, UI 
 ## Premiere transitions and review
 
 - Use the installed Mister Horse Animation Composer (Premiere Composer) for scene transitions. Always use **Pan Top** when cutting from a person to the app UI or from the app UI back to a person, including close-ups where the phone screen is the focus.
-- Always add a fitting Mister Horse transition from each hook into the main body in every finished version, including V1. Compare the last hook shot with the first body shot and choose the effect for their motion, framing and mood. Use **Pan Top** for person ↔ app UI cuts. Otherwise choose a fitting pan, Flash Blur or Light Leak. Align the transition with the picture cut and music drop when present. Keep hook text and captions steady above the effect and leave transition sound off unless requested.
-- For other scene changes, favor **pans**, **Flash Blur** or **Light Leaks**. Use them selectively. Keep clean cuts within continuous demonstrations and between alternate hooks. Keep captions steady and preserve voiceover timing and existing audio.
+- Always add a fitting Mister Horse transition from each hook into the main body in every finished version, including V1. Compare the last hook shot with the first body shot and choose the effect for their motion, framing and mood. Use **Pan Top** for person ↔ app UI cuts. Otherwise choose a fitting pan, Flash Blur or Light Leak. Align the transition with the picture cut and music drop when present. Leave transition sound off unless requested.
+- Place every scene transition **above all other visual layers** for its full duration, including footage, overlays, app UI, graphics, hook text, captions and subtitles. Keep the transition layers in their original order. Recheck the stacking order after adding or editing any layer.
+- Always show **exactly one line of subtitles at a time**. Never wrap or stack subtitle lines. Split longer sentences into consecutive cues at natural phrase breaks, preserving every spoken word and syncing each cue to the voiceover. Check the Program Monitor for automatic wrapping and safe margins.
+- For other scene changes, favor **pans**, **Flash Blur** or **Light Leaks**. Use them selectively. Keep clean cuts within continuous demonstrations and between alternate hooks. Preserve voiceover timing and existing audio.
 - **No video renders or exports unless the user explicitly requests them.** This includes temporary review videos, test ranges, preview renders, final exports and Media Encoder jobs. Check the timeline and Program Monitor in Premiere, save the project and leave the sequence open for the user to review. A request to edit, finish or check a sequence does not authorize an export.
 
 ## Requested stage
@@ -136,11 +142,13 @@ For realistic people, comparison hooks, multi-panel shots, product walkthroughs 
 
 ## Higgsfield and Happy Wan
 
+For every Happy Wan prompt, including revisions and extensions, explicitly state **ABSOLUTELY NO MUSIC** unless the user specifically asks for music in the generated clip. Default to **SFX only**. Specify natural, scene-matched sound effects and exclude background music, scores, beats, jingles and melodic beds. If the user requests speech or silence, honor that request and keep music excluded. Music planned for the final edit does not authorize music in the generated clip.
+
 Before writing or revising any Happy Wan prompt, read [the production guide](references/higgsfield-happy-wan.md) and [the examples](references/happy-wan-examples.md). Apply section 5 and the relevant examples to drafts, individual shots, prompt-only requests, edits, repairs, extensions and short follow-ups. Reuse both readings within the same chat unless the files change. For other Higgsfield production work, consult the production guide.
 
 Use the edited VO when available. Return a paste-ready prompt for prompt-only work. Writing a prompt never triggers an upload, quote or generation on its own.
 
-- Preserve the user's selected model and resolution within the project. **Happy Wan means `happy_wan`, not Happy Wan Prime.** For the observed projects the user chose 720p, vertical 9:16. These choices do not override a different new brief or the connector's routing for an unspecified model.
+- Apply the Happy Wan 720p rule above. Keep vertical 9:16 unless the brief specifies a different aspect ratio.
 - Choose duration from the real narration and action. Happy Wan supported whole-second 2–45s clips when checked; verify its live schema before relying on these limits. Use longer timed multi-shot generations when the user wants fewer generations, rather than imposing the Grok six-second default on Wan.
 - Use purposeful native camera action: push in on a visible speaker, reveal the relevant prop, track a pickup, or move into a readable phone screen. An off-screen App voice should stay off-screen; visible characters must not lip-sync it.
 - Distinguish silent video (`generate_audio: false`) from SFX-only video (`generate_audio: true` with explicit no speech/music instructions). An existing VO in Premiere is a timing source, not a reason to synthesize or attach another voice to the Wan generation.
@@ -171,7 +179,7 @@ A slow, gentle camera push-in is preferred in most scenes where it improves the 
 - Keep motion inside the requested elements. Printed portraits and phone photos remain still unless explicitly animated; do not animate their faces merely because the camera or hands move.
 - Use a natural closed-mouth selfie for a result portrait, not a frame of the talking head speaking. Preserve it as a still photo during UI animation. Give a separate live reaction shot when the script calls for raised eyebrows, an open mouth, or leaning in.
 
-For spoken sequences, preserve exact dialogue, speaker assignments, supplied voice references, and requested pronunciation. Allow time for natural delivery. Do not add dialogue, music, or subtitles to B-roll unless requested or part of the brief.
+For spoken sequences, preserve exact dialogue, speaker assignments, supplied voice references, and requested pronunciation. Allow time for natural delivery. Do not add dialogue or subtitles to B-roll unless requested or part of the brief. Add music to Happy Wan footage only when the user explicitly requests it in that footage.
 
 See [references/prompt-examples.md](references/prompt-examples.md) only when an example would help with a tap, hard cut, or interface animation.
 
