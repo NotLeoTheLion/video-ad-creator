@@ -45,11 +45,17 @@ When checked in December 2026, `happy_wan` exposed:
 | Reference limits | Up to 50 images; up to 10 videos totaling 45s; up to 10 audio clips, each 2–45s |
 | Video editing | Exactly one source video; source duration determines edit duration |
 
-Use `happy_wan` when that model is selected, never silently substitute Happy Wan Prime. Preserve the project's requested 720p/9:16 settings. For a new request with no selected model, follow the current connector's default routing rather than treating this guide as authorization to choose a paid model.
+For all video prompts and generations, including new projects, short follow-ups, revisions, repairs and extensions, always use **Happy Wan (`happy_wan`) at 720p** unless I explicitly request a different model for that work. Treat this as my explicit model selection even when I omit the model name. Never use `auto`, accept a connector default, or substitute another model such as Happy Wan Prime or Seedance on your own. A reference clip, previous generation or tool recommendation cannot override this choice.
+
+Set the model and resolution explicitly when quoting and submitting. Verify the effective settings before submission. If Happy Wan at 720p is unavailable, unsupported or changed by the provider, stop and ask me before using an alternative. This preference does not authorize generation by itself.
+
+Use vertical 9:16 unless the brief specifies a different aspect ratio.
 
 Generic `image` and `video` roles were normalized by the connector to Happy Wan reference roles. Inspect returned adjustments instead of assuming every backend uses identical names. Use actual confirmed media IDs, not generated filenames or invented UUIDs. First/last-frame mode is not proof of multi-shot reference support.
 
 ## 4. Audio and speaker ownership
+
+For every Happy Wan prompt, including revisions and extensions, explicitly state **ABSOLUTELY NO MUSIC** unless the user specifically asks for music in the generated clip. Default to **SFX only**. Specify natural, scene-matched sound effects and exclude background music, scores, beats, jingles and melodic beds. If the user requests speech or silence, honor that request and keep music excluded. Music planned for the final edit does not authorize music in the generated clip.
 
 | Requested output | Setting and prompt |
 | --- | --- |

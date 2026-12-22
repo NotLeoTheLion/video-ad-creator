@@ -1,5 +1,7 @@
 # Happy Wan examples and production lessons
 
+For every Happy Wan prompt, including revisions and extensions, explicitly state **ABSOLUTELY NO MUSIC** unless the user specifically asks for music in the generated clip. Default to **SFX only**. Specify natural, scene-matched sound effects and exclude background music, scores, beats, jingles and melodic beds. If the user requests speech or silence, honor that request and keep music excluded. Music planned for the final edit does not authorize music in the generated clip.
+
 Read this file alongside the production guide. Apply only the patterns relevant to the current request. These are patterns from the LakiLaki projects, not mandatory characters, styles, durations, brand claims or scene counts for other ads. Use the live connector schema and the user's current script.
 
 ## Talking makeup: group a complete exchange
